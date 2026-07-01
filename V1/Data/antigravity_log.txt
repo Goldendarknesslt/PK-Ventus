@@ -1,0 +1,6 @@
+[2026-07-01 01:09:35 -0400] Antigravity Animation Resolution:
+ - Renamed database animation 'Common:DISABLED_MegaEvolution' (formerly 'Common:MegaEvolution') to 'Common:DISABLED_MegaEvolution'
+ - Renamed database animation 'Common:DISABLED_MegaEvolution2' (formerly 'Common:MegaEvolution2') to 'Common:DISABLED_MegaEvolution2'
+ - Renamed database animation 'Common:DISABLED_UltraBurst' (formerly 'Common:UltraBurst') to 'Common:DISABLED_UltraBurst'
+ - Renamed database animation 'Common:DISABLED_UltraBurst2' (formerly 'Common:UltraBurst2') to 'Common:DISABLED_UltraBurst2'
+ - Saved updated Data/PkmnAnimations.rxdata
