@@ -346,30 +346,24 @@ class Battle
   # Animates Dynamax and updates battler's attributes.
   #-----------------------------------------------------------------------------
   def pbAnimateDynamax(battler)
-    if @scene.pbCommonAnimationExists?("Dynamax")
-      pbCommonAnimation("Dynamax", battler)
+    if Settings::SHOW_DYNAMAX_ANIM && $PokemonSystem.battlescene == 0
+      @scene.pbShowDynamax(battler.index)
       battler.makeDynamax
-      pbCommonAnimation("Dynamax2", battler)
-    else 
-      if Settings::SHOW_DYNAMAX_ANIM && $PokemonSystem.battlescene == 0
-        @scene.pbShowDynamax(battler.index)
+    else
+      type = (battler.hasEmax?) ? "Eternamax" : (battler.hasGmax?) ? "Gigantamax" : "Dynamax"
+      idxBattler = battler.index
+      if battler.wild?
+        pbDisplay(_INTL("{1} surrounded itself in {2} energy!", battler.pbThis, type))
+        @scene.pbRevertBattlerStart(idxBattler)
         battler.makeDynamax
+        @scene.pbRevertBattlerEnd
       else
-        type = (battler.hasEmax?) ? "Eternamax" : (battler.hasGmax?) ? "Gigantamax" : "Dynamax"
-        idxBattler = battler.index
-        if battler.wild?
-          pbDisplay(_INTL("{1} surrounded itself in {2} energy!", battler.pbThis, type))
-          @scene.pbRevertBattlerStart(idxBattler)
-          battler.makeDynamax
-          @scene.pbRevertBattlerEnd
-        else
-          trainerName = pbGetOwnerName(idxBattler)
-          pbDisplay(_INTL("{1} recalled {2}!", trainerName, battler.pbThis(true)))
-          xpos, ypos = @scene.sprites["pokemon_#{idxBattler}"].x, @scene.sprites["pokemon_#{idxBattler}"].y
-          @scene.pbRecall(idxBattler)
-          pbDisplay(_INTL("{1}'s ball surges with {2} energy!", battler.pbThis, type))
-          @scene.pbDynamaxSendOut(idxBattler, xpos, ypos)
-        end
+        trainerName = pbGetOwnerName(idxBattler)
+        pbDisplay(_INTL("{1} recalled {2}!", trainerName, battler.pbThis(true)))
+        xpos, ypos = @scene.sprites["pokemon_#{idxBattler}"].x, @scene.sprites["pokemon_#{idxBattler}"].y
+        @scene.pbRecall(idxBattler)
+        pbDisplay(_INTL("{1}'s ball surges with {2} energy!", battler.pbThis, type))
+        @scene.pbDynamaxSendOut(idxBattler, xpos, ypos)
       end
     end
   end

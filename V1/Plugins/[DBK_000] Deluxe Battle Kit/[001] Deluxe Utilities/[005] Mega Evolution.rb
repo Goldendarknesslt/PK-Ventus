@@ -124,22 +124,15 @@ class Battle
   end
   
   def pbAnimateMegaEvolution(battler)
-    if @scene.pbCommonAnimationExists?("MegaEvolution")
-      pbCommonAnimation("MegaEvolution", battler)
+    if Settings::SHOW_MEGA_ANIM && $PokemonSystem.battlescene == 0
+      @scene.pbShowMegaEvolution(battler.index)
       battler.pokemon.makeMega
       battler.form_update(true)
-      pbCommonAnimation("MegaEvolution2", battler)
-    else 
-      if Settings::SHOW_MEGA_ANIM && $PokemonSystem.battlescene == 0
-        @scene.pbShowMegaEvolution(battler.index)
-        battler.pokemon.makeMega
-        battler.form_update(true)
-      else
-        @scene.pbRevertBattlerStart(battler.index)
-        battler.pokemon.makeMega
-        battler.form_update(true)
-        @scene.pbRevertBattlerEnd
-      end
+    else
+      @scene.pbRevertBattlerStart(battler.index)
+      battler.pokemon.makeMega
+      battler.form_update(true)
+      @scene.pbRevertBattlerEnd
     end
   end
 end

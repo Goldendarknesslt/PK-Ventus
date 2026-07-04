@@ -1,428 +1,428 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [ZRING]
-Name = Z-Ring
-NamePlural = Z-Rings
+Name = Pulsera Z
+NamePlural = Pulseras Z
 Pocket = 8
 Price = 0
 Flags = KeyItem,ZRing
-Description = A mysterious ring that enables Pokémon to use Z-Power if they are holding a compatible Z-Crystal.
+Description = Una misteriosa pulsera que permite a los PokÃ©mon usar el Poder Z si llevan un Cristal Z compatible.
 #-------------------------------
 [ZPOWERRING]
-Name = Z-Power Ring
-NamePlural = Z-Power Rings
+Name = Superpulsera Z
+NamePlural = Superpulseras Z
 Pocket = 8
 Price = 0
 Flags = KeyItem,ZRing
-Description = A mysterious ring that enables Pokémon to use Z-Power if they are holding a compatible Z-Crystal.
+Description = Una misteriosa pulsera que permite a los PokÃ©mon usar el Poder Z si llevan un Cristal Z compatible.
 #-------------------------------
 [ZBOOSTER]
-Name = Z-Booster
-NamePlural = Z-Boosters
+Name = Potenciador Z
+NamePlural = Potenciadores Z
 Pocket = 7
 Price = 4000
 BattleUse = Direct
 Flags = Fling_30,UsesAllBattleActions
-Description = A crystal brimming with Z-Power. It can fully recharge your Z-Ring in battle.
+Description = Un cristal rebosante de Poder Z. Puede recargar completamente tu Pulsera Z en combate.
 #-------------------------------
 [NORMALIUMZ]
-Name = Normalium Z
-NamePlural = Normalium Z
+Name = Normastal Z
+NamePlural = Normastal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = BREAKNECKBLITZ
-Description = It converts Z-Power into crystals that upgrade Normal-type moves to Normal-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Normal-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Normal a Movimientos Z de tipo Normal.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Normal en un Movimiento Z.
 #-------------------------------
 [FIGHTINIUMZ]
-Name = Fightinium Z
-NamePlural = Fightinium Z
+Name = Lutestal Z
+NamePlural = Lutestal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = ALLOUTPUMMELING
-Description = It converts Z-Power into crystals that upgrade Fighting-type moves to Fighting-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Fighting-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Lucha a Movimientos Z de tipo Lucha.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Lucha en un Movimiento Z.
 #-------------------------------
 [FLYINIUMZ]
-Name = Flyinium Z
-NamePlural = Flyinium Z
+Name = Aerostal Z
+NamePlural = Aerostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = SUPERSONICSKYSTRIKE
-Description = It converts Z-Power into crystals that upgrade Flying-type moves to Flying-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Flying-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Volador a Movimientos Z de tipo Volador.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Volador en un Movimiento Z.
 #-------------------------------
 [POISONIUMZ]
-Name = Poisonium Z
-NamePlural = Poisonium Z
+Name = Toxistal Z
+NamePlural = Toxistal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = ACIDDOWNPOUR
-Description = It converts Z-Power into crystals that upgrade Poison-type moves to Poison-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Poison-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Veneno a Movimientos Z de tipo Veneno.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Veneno en un Movimiento Z.
 #-------------------------------
 [GROUNDIUMZ]
-Name = Groundium Z
-NamePlural = Groundium Z
+Name = Geostal Z
+NamePlural = Geostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = TECTONICRAGE
-Description = It converts Z-Power into crystals that upgrade Ground-type moves to Ground-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Ground-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Tierra a Movimientos Z de tipo Tierra.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Tierra en un Movimiento Z.
 #-------------------------------
 [ROCKIUMZ]
-Name = Rockium Z
-NamePlural = Rockium Z
+Name = Litostal Z
+NamePlural = Litostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = CONTINENTALCRUSH
-Description = It converts Z-Power into crystals that upgrade Rock-type moves to Rock-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Rock-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Roca a Movimientos Z de tipo Roca.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Roca en un Movimiento Z.
 #-------------------------------
 [BUGINIUMZ]
-Name = Buginium Z
-NamePlural = Buginium Z
+Name = Insectostal Z
+NamePlural = Insectostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = SAVAGESPINOUT
-Description = It converts Z-Power into crystals that upgrade Bug-type moves to Bug-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Bug-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Bicho a Movimientos Z de tipo Bicho.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Bicho en un Movimiento Z.
 #-------------------------------
 [GHOSTIUMZ]
-Name = Ghostium Z
-NamePlural = Ghostium Z
+Name = Espectrostal Z
+NamePlural = Espectrostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = NEVERENDINGNIGHTMARE
-Description = It converts Z-Power into crystals that upgrade Ghost-type moves to Ghost-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Ghost-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Fantasma a Movimientos Z de tipo Fantasma.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Fantasma en un Movimiento Z.
 #-------------------------------
 [STEELIUMZ]
-Name = Steelium Z
-NamePlural = Steelium Z
+Name = Metalostal Z
+NamePlural = Metalostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = CORKSCREWCRASH
-Description = It converts Z-Power into crystals that upgrade Steel-type moves to Steel-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Steel-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Acero a Movimientos Z de tipo Acero.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Acero en un Movimiento Z.
 #-------------------------------
 [FIRIUMZ]
-Name = Firium Z
-NamePlural = Firium Z
+Name = Pirostal Z
+NamePlural = Pirostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = INFERNOOVERDRIVE
-Description = It converts Z-Power into crystals that upgrade Fire-type moves to Fire-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Fire-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Fuego a Movimientos Z de tipo Fuego.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Fuego en un Movimiento Z.
 #-------------------------------
 [WATERIUMZ]
-Name = Waterium Z
-NamePlural = Waterium Z
+Name = Hidrostal Z
+NamePlural = Hidrostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = HYDROVORTEX
-Description = It converts Z-Power into crystals that upgrade Water-type moves to Water-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Water-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Agua a Movimientos Z de tipo Agua.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Agua en un Movimiento Z.
 #-------------------------------
 [GRASSIUMZ]
-Name = Grassium Z
-NamePlural = Grassium Z
+Name = Fitostal Z
+NamePlural = Fitostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = BLOOMDOOM
-Description = It converts Z-Power into crystals that upgrade Grass-type moves to Grass-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Grass-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Planta a Movimientos Z de tipo Planta.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Planta en un Movimiento Z.
 #-------------------------------
 [ELECTRIUMZ]
-Name = Electrium Z
-NamePlural = Electrium Z
+Name = Voltastal Z
+NamePlural = Voltastal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = GIGAVOLTHAVOC
-Description = It converts Z-Power into crystals that upgrade Electric-type moves to Electric-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Electric-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo ElÃ©ctrico a Movimientos Z de tipo ElÃ©ctrico.
+HeldDescription = Cristal que permite convertir los movimientos de tipo ElÃ©ctrico en un Movimiento Z.
 #-------------------------------
 [PSYCHIUMZ]
-Name = Psychium Z
-NamePlural = Psychium Z
+Name = Psicostal Z
+NamePlural = Psicostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = SHATTEREDPSYCHE
-Description = It converts Z-Power into crystals that upgrade Psychic-type moves to Psychic-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Psychic-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo PsÃ­quico a Movimientos Z de tipo PsÃ­quico.
+HeldDescription = Cristal que permite convertir los movimientos de tipo PsÃ­quico en un Movimiento Z.
 #-------------------------------
 [ICIUMZ]
-Name = Icium Z
-NamePlural = Icium Z
+Name = Criostal Z
+NamePlural = Criostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = SUBZEROSLAMMER
-Description = It converts Z-Power into crystals that upgrade Ice-type moves to Ice-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Ice-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Hielo a Movimientos Z de tipo Hielo.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Hielo en un Movimiento Z.
 #-------------------------------
 [DRAGONIUMZ]
-Name = Dragonium Z
-NamePlural = Dragonium Z
+Name = Dracostal Z
+NamePlural = Dracostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = DEVASTATINGDRAKE
-Description = It converts Z-Power into crystals that upgrade Dragon-type moves to Dragon-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Dragon-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo DragÃ³n a Movimientos Z de tipo DragÃ³n.
+HeldDescription = Cristal que permite convertir los movimientos de tipo DragÃ³n en un Movimiento Z.
 #-------------------------------
 [DARKINIUMZ]
-Name = Darkinium Z
-NamePlural = Darkinium Z
+Name = Noctostal Z
+NamePlural = Noctostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = BLACKHOLEECLIPSE
-Description = It converts Z-Power into crystals that upgrade Dark-type moves to Dark-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Dark-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Siniestro a Movimientos Z de tipo Siniestro.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Siniestro en un Movimiento Z.
 #-------------------------------
 [FAIRIUMZ]
-Name = Fairium Z
-NamePlural = Fairium Z
+Name = Alastal Z
+NamePlural = Alastal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = TWINKLETACKLE
-Description = It converts Z-Power into crystals that upgrade Fairy-type moves to Fairy-type Z-Moves.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Fairy-type moves to Z-Moves.
+Description = Convierte el Poder Z para mejorar los movimientos de tipo Hada a Movimientos Z de tipo Hada.
+HeldDescription = Cristal que permite convertir los movimientos de tipo Hada en un Movimiento Z.
 #-------------------------------
 [PIKANIUMZ]
-Name = Pikanium Z
-NamePlural = Pikanium Z
+Name = Pikastestal Z
+NamePlural = Pikastestal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal,UsableByAllForms
 Move = CATASTROPIKA
-Description = It converts Z-Power into crystals that upgrade Pikachu's Volt Tackle to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Pikachu's Volt Tackle to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Voltio Cruel de Pikachu a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Voltio Cruel de Pikachu en su Movimiento Z exclusivo.
 ZCombo = VOLTTACKLE,PIKACHU
 #-------------------------------
 [PIKASHUNIUMZ]
-Name = Pikashunium Z
-NamePlural = Pikashunium Z
+Name = Pikashustal Z
+NamePlural = Pikashustal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = TENMILLIONVOLTTHUNDERBOLT
-Description = It converts Z-Power into crystals that upgrade a capped Pikachu's Thunderbolt to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades a capped Pikachu's Thunderbolt to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Rayo de Pikachu de gorra a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Rayo de Pikachu de gorra en su Movimiento Z exclusivo.
 ZCombo = THUNDERBOLT,PIKACHU_8,PIKACHU_9,PIKACHU_10,PIKACHU_11,PIKACHU_12,PIKACHU_13,PIKACHU_14,PIKACHU_15
 #-------------------------------
 [ALORAICHIUMZ]
-Name = Aloraichium Z
-NamePlural = Aloraichium Z
+Name = Aloraistal Z
+NamePlural = Aloraistal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = STOKEDSPARKSURFER
-Description = It converts Z-Power into crystals that upgrade Alolan Raichu's Thunderbolt to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Alolan Raichu's Thunderbolt to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Rayo de Raichu de Alola a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Rayo de Raichu de Alola en su Movimiento Z exclusivo.
 ZCombo = THUNDERBOLT,RAICHU_1
 #-------------------------------
 [EEVIUMZ]
-Name = Eevium Z
-NamePlural = Eevium Z
+Name = Eevestal Z
+NamePlural = Eevestal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = EXTREMEEVOBOOST
-Description = It converts Z-Power into crystals that upgrade Eevee's Last Resort to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Eevee's Last Resort to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Ãšltima Baza de Eevee a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Ãšltima Baza de Eevee en su Movimiento Z exclusivo.
 ZCombo = LASTRESORT,EEVEE
 #-------------------------------
 [SNORLIUMZ]
-Name = Snorlium Z
-NamePlural = Snorlium Z
+Name = Snorlastal Z
+NamePlural = Snorlastal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = PULVERIZINGPANCAKE
-Description = It converts Z-Power into crystals that upgrade Snorlax's Giga Impact to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Snorlax's Giga Impact to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Giga Impacto de Snorlax a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Giga Impacto de Snorlax en su Movimiento Z exclusivo.
 ZCombo = GIGAIMPACT,SNORLAX
 #-------------------------------
 [MEWNIUMZ]
-Name = Mewnium Z
-NamePlural = Mewnium Z
+Name = Mewstal Z
+NamePlural = Mewstal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = GENESISSUPERNOVA
-Description = It converts Z-Power into crystals that upgrade Mew's Psychic to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Mew's Psychic to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento PsÃ­quico de Mew a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento PsÃ­quico de Mew en su Movimiento Z exclusivo.
 ZCombo = PSYCHIC,MEW
 #-------------------------------
 [DECIDIUMZ]
-Name = Decidium Z
-NamePlural = Decidium Z
+Name = Decidustal Z
+NamePlural = Decidustal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = SINISTERARROWRAID
-Description = It converts Z-Power into crystals that upgrade Decidueye's Spirit Shackle to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Decidueye's Spirit Shackle to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Puntada SombrÃ­a de Decidueye a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Puntada SombrÃ­a de Decidueye en su Movimiento Z exclusivo.
 ZCombo = SPIRITSHACKLE,DECIDUEYE
 #-------------------------------
 [INCINIUMZ]
-Name = Incinium Z
-NamePlural = Incinium Z
+Name = Incinostal Z
+NamePlural = Incinostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = MALICIOUSMOONSAULT
-Description = It converts Z-Power into crystals that upgrade Incineroar's Darkest Lariat to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Incineroar's Darkest Lariat to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Lariat Oscuro de Incineroar a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Lariat Oscuro de Incineroar en su Movimiento Z exclusivo.
 ZCombo = DARKESTLARIAT,INCINEROAR
 #-------------------------------
 [PRIMARIUMZ]
-Name = Primarium Z
-NamePlural = Primarium Z
+Name = Primarstal Z
+NamePlural = Primarstal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = OCEANICOPERETTA
-Description = It converts Z-Power into crystals that upgrade Primarina's Sparkling Aria to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Primarina's Sparkling Aria to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Aria Burbuja de Primarina a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Aria Burbuja de Primarina en su Movimiento Z exclusivo.
 ZCombo = SPARKLINGARIA,PRIMARINA
 #-------------------------------
 [LYCANIUMZ]
-Name = Lycanium Z
-NamePlural = Lycanium Z
+Name = Lycanrostal Z
+NamePlural = Lycanrostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal,UsableByAllForms
 Move = SPLINTEREDSTORMSHARDS
-Description = It converts Z-Power into crystals that upgrade Lycanroc's Stone Edge to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Lycanroc's Stone Edge to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Roca Afilada de Lycanroc a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Roca Afilada de Lycanroc en su Movimiento Z exclusivo.
 ZCombo = STONEEDGE,LYCANROC
 #-------------------------------
 [MIMIKIUMZ]
-Name = Mimikium Z
-NamePlural = Mimikium Z
+Name = Mimikustal Z
+NamePlural = Mimikustal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal,UsableByAllForms
 Move = LETSSNUGGLEFOREVER
-Description = It converts Z-Power into crystals that upgrade Mimikyu's Play Rough to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Mimikyu's Play Rough to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento CarantoÃ±a de Mimikyu a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento CarantoÃ±a de Mimikyu en su Movimiento Z exclusivo.
 ZCombo = PLAYROUGH,MIMIKYU
 #-------------------------------
 [KOMMONIUMZ]
-Name = Kommonium Z
-NamePlural = Kommonium Z
+Name = Kommostal Z
+NamePlural = Kommostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = CLANGOROUSSOULBLAZE
-Description = It converts Z-Power into crystals that upgrade Kommo-o's Clanging Scales to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Kommo-o's Clanging Scales to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Fragor Escamas de Kommo-o a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Fragor Escamas de Kommo-o en su Movimiento Z exclusivo.
 ZCombo = CLANGINGSCALES,KOMMOO
 #-------------------------------
 [TAPUNIUMZ]
-Name = Tapunium Z
-NamePlural = Tapunium Z
+Name = Tapistal Z
+NamePlural = Tapistal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = GUARDIANOFALOLA
-Description = It converts Z-Power into crystals that upgrade the tapus' Nature's Madness to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades the tapu's Nature's Madness to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Furia Natural de los Tapu a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Furia Natural de los Tapu en su Movimiento Z exclusivo.
 ZCombo = NATURESMADNESS,TAPUKOKO,TAPULELE,TAPUBULU,TAPUFINI
 #-------------------------------
 [SOLGANIUMZ]
-Name = Solganium Z
-NamePlural = Solganium Z
+Name = Solgaleostal Z
+NamePlural = Solgaleostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = SEARINGSUNRAZESMASH
-Description = It converts Z-Power into crystals that upgrade Solgaleo's Sunsteel Strike to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Solgaleo's Sunsteel Strike to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Meteoimpacto de Solgaleo a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Meteoimpacto de Solgaleo en su Movimiento Z exclusivo.
 ZCombo = SUNSTEELSTRIKE,SOLGALEO,NECROZMA_1
 #-------------------------------
 [LUNALIUMZ]
-Name = Lunalium Z
-NamePlural = Lunalium Z
+Name = Lunalastal Z
+NamePlural = Lunalastal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = MENACINGMOONRAZEMAELSTROM
-Description = It converts Z-Power into crystals that upgrade Lunala's Moongeist Beam to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Lunala's Moongeist Beam to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Rayo UmbrÃ­o de Lunala a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Rayo UmbrÃ­o de Lunala en su Movimiento Z exclusivo.
 ZCombo = MOONGEISTBEAM,LUNALA,NECROZMA_2
 #-------------------------------
 [MARSHADIUMZ]
-Name = Marshadium Z
-NamePlural = Marshadium Z
+Name = Marshadostal Z
+NamePlural = Marshadostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = SOULSTEALING7STARSTRIKE
-Description = It converts Z-Power into crystals that upgrade Marshadow's Spectral Thief to an exclusive Z-Move.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Marshadow's Spectral Thief to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Robasombra de Marshadow a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Robasombra de Marshadow en su Movimiento Z exclusivo.
 ZCombo = SPECTRALTHIEF,MARSHADOW
 #-------------------------------
 [ULTRANECROZIUMZ]
-Name = Ultranecrozium Z
-NamePlural = Ultranecrozium Z
+Name = Ultranecrozostal Z
+NamePlural = Ultranecrozostal Z
 Pocket = 9
 Price = 0
 FieldUse = OnPokemon
 Flags = KeyItem,ZCrystal
 Move = LIGHTTHATBURNSTHESKY
-Description = It's a crystal that turns Necrozma fused with Solgaleo or Lunala into a new form.
-HeldDescription = This is a crystallized form of Z-Power. It upgrades Necrozma's Photon Geyser to a Z-Move.
+Description = Convierte el Poder Z en cristales que mejoran el movimiento Geoda de Luz de Necrozma a un Movimiento Z exclusivo.
+HeldDescription = Cristal que permite convertir el movimiento Geoda de Luz de Necrozma en su Movimiento Z exclusivo.
 ZCombo = PHOTONGEYSER,NECROZMA_3,NECROZMA_4

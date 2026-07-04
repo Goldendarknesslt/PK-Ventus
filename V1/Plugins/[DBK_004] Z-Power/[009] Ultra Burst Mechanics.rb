@@ -281,22 +281,15 @@ class Battle
   # Animates Ultra Burst and updates the battler's form.
   #-----------------------------------------------------------------------------
   def pbAnimateUltraBurst(battler)
-    if @scene.pbCommonAnimationExists?("UltraBurst")
-      pbCommonAnimation("UltraBurst", battler)
+    if Settings::SHOW_ULTRA_ANIM && $PokemonSystem.battlescene == 0
+      @scene.pbShowUltraBurst(battler.index)
       battler.pokemon.makeUltra
       battler.form_update(true)
-      pbCommonAnimation("UltraBurst2", battler)
-    else 
-      if Settings::SHOW_ULTRA_ANIM && $PokemonSystem.battlescene == 0
-        @scene.pbShowUltraBurst(battler.index)
-        battler.pokemon.makeUltra
-        battler.form_update(true)
-      else
-        @scene.pbRevertBattlerStart(battler.index)
-        battler.pokemon.makeUltra
-        battler.form_update(true)
-        @scene.pbRevertBattlerEnd
-      end
+    else
+      @scene.pbRevertBattlerStart(battler.index)
+      battler.pokemon.makeUltra
+      battler.form_update(true)
+      @scene.pbRevertBattlerEnd
     end
   end
 

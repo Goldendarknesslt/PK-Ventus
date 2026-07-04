@@ -93,9 +93,7 @@ class Battle::Move
       trigger = (@status_zmove) ? "BeforeZStatus" : "BeforeZMove"
       @battle.pbDeluxeTriggers(user, nil, trigger, user.species, @type, @id)
       @battle.pbDisplayBrief(_INTL("{1} surrounded itself with its Z-Power!", user.pbThis))
-      if @battle.scene.pbCommonAnimationExists?("ZMove")
-        pbCommonAnimation("ZMove", user)
-      elsif Settings::SHOW_ZMOVE_ANIM && $PokemonSystem.battlescene == 0
+      if Settings::SHOW_ZMOVE_ANIM && $PokemonSystem.battlescene == 0
         pbWait(0.5)
         @battle.scene.pbShowZMove(user.index, @id)
       end

@@ -213,6 +213,25 @@ class Battle::Scene
     if battler.moves[@lastMove[idxBattler]]&.id
       moveIndex = @lastMove[idxBattler]
     end
+    
+    @last_tab_pressed = false
+    
+    # Gather all eligible mechanics
+    mechanics = []
+    mechanics.push(:mega) if @battle.respond_to?(:pbCanMegaEvolve?) && @battle.pbCanMegaEvolve?(idxBattler)
+    mechanics.push(:zmove) if @battle.respond_to?(:pbCanZMove?) && @battle.pbCanZMove?(idxBattler)
+    mechanics.push(:dynamax) if @battle.respond_to?(:pbCanDynamax?) && @battle.pbCanDynamax?(idxBattler)
+    mechanics.push(:tera) if @battle.respond_to?(:pbCanTerastallize?) && @battle.pbCanTerastallize?(idxBattler)
+    mechanics.push(:ultra) if @battle.respond_to?(:pbCanUltraBurst?) && @battle.pbCanUltraBurst?(idxBattler)
+    
+    # Imprimir en la consola negra para depurar las mecánicas detectadas
+    echoln "--- MECH ELIGIBLE FOR #{battler.name}: #{mechanics.inspect} ---"
+    
+    if !mechanics.empty?
+      active_idx = mechanics.index(specialAction) || 0
+      specialAction = mechanics[active_idx]
+    end
+    
     cw.setIndexAndMode(moveIndex, (!specialAction.nil?) ? 1 : 0)
     pbSetSpecialActionModes(idxBattler, specialAction, cw)
     cw.refresh
@@ -242,6 +261,26 @@ class Battle::Scene
         cw.index -= 2 if (cw.index & 2) == 2
       elsif Input.trigger?(Input::DOWN)
         cw.index += 2 if battler.moves[cw.index + 2]&.id && (cw.index & 2) == 0
+      elsif mechanics.length > 1 && proc {
+        @get_async_key_state ||= Win32API.new("user32", "GetAsyncKeyState", "i", "i") rescue nil
+        if @get_async_key_state
+          curr_tab = (@get_async_key_state.call(0x09) & 0x8000) > 0
+          trig = (curr_tab && !@last_tab_pressed)
+          @last_tab_pressed = curr_tab
+          trig
+        else
+          false
+        end
+      }.call
+        @battle.pbUnregisterAllSpecialActions(idxBattler)
+        active_idx = (active_idx + 1) % mechanics.length
+        specialAction = mechanics[active_idx]
+        cw.chosenButton = specialAction
+        cw.setIndexAndMode(cw.index, 1)
+        pbSetSpecialActionModes(idxBattler, specialAction, cw)
+        pbPlayCursorSE
+        needFullRefresh = true
+        needRefresh = true
       end
       if cw.index != oldIndex
         pbPlayCursorSE

@@ -1,215 +1,215 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [TERAORB]
-Name = Tera Orb
-NamePlural = Tera Orbs
+Name = Orbe Teracristal
+NamePlural = Orbes Teracristal
 Pocket = 8
 Price = 0
 Flags = KeyItem,TeraOrb
-Description = An orb that holds the power to crystallize. When charged, it allows Pokémon to Terastallize.
+Description = Un orbe que posee el poder de cristalizar. Cuando estÃ¡ cargado, permite a los PokÃ©mon teracristalizarse.
 #-------------------------------
 [NORMALTERASHARD]
-Name = Normal Tera Shard
-NamePlural = Normal Tera Shards
+Name = Teralito Normal
+NamePlural = Teralitos Normal
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_NORMAL
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [FIRETERASHARD]
-Name = Fire Tera Shard
-NamePlural = Fire Tera Shards
+Name = Teralito Fuego
+NamePlural = Teralitos Fuego
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_FIRE
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [WATERTERASHARD]
-Name = Water Tera Shard
-NamePlural = Water Tera Shards
+Name = Teralito Agua
+NamePlural = Teralitos Agua
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_WATER
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [ELECTRICTERASHARD]
-Name = Electric Tera Shard
-NamePlural = Electric Tera Shards
+Name = Teralito ElÃ©ctrico
+NamePlural = Teralitos ElÃ©ctrico
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_ELECTRIC
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [GRASSTERASHARD]
-Name = Grass Tera Shard
-NamePlural = Grass Tera Shards
+Name = Teralito Planta
+NamePlural = Teralitos Planta
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_GRASS
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [ICETERASHARD]
-Name = Ice Tera Shard
-NamePlural = Ice Tera Shards
+Name = Teralito Hielo
+NamePlural = Teralitos Hielo
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_ICE
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [FIGHTINGTERASHARD]
-Name = Fighting Tera Shard
-NamePlural = Fighting Tera Shards
+Name = Teralito Lucha
+NamePlural = Teralitos Lucha
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_FIGHTING
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [POISONTERASHARD]
-Name = Poison Tera Shard
-NamePlural = Poison Tera Shards
+Name = Teralito Veneno
+NamePlural = Teralitos Veneno
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_POISON
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [GROUNDTERASHARD]
-Name = Ground Tera Shard
-NamePlural = Ground Tera Shards
+Name = Teralito Tierra
+NamePlural = Teralitos Tierra
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_GROUND
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [FLYINGTERASHARD]
-Name = Flying Tera Shard
-NamePlural = Flying Tera Shards
+Name = Teralito Volador
+NamePlural = Teralitos Volador
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_FLYING
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [PSYCHICTERASHARD]
-Name = Psychic Tera Shard
-NamePlural = Psychic Tera Shards
+Name = Teralito PsÃ­quico
+NamePlural = Teralitos PsÃ­quico
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_PSYCHIC
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [BUGTERASHARD]
-Name = Bug Tera Shard
-NamePlural = Bug Tera Shards
+Name = Teralito Bicho
+NamePlural = Teralitos Bicho
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_BUG
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [ROCKTERASHARD]
-Name = Rock Tera Shard
-NamePlural = Rock Tera Shards
+Name = Teralito Roca
+NamePlural = Teralitos Roca
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_ROCK
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [GHOSTTERASHARD]
-Name = Ghost Tera Shard
-NamePlural = Ghost Tera Shards
+Name = Teralito Fantasma
+NamePlural = Teralitos Fantasma
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_GHOST
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [DRAGONTERASHARD]
-Name = Dragon Tera Shard
-NamePlural = Dragon Tera Shards
+Name = Teralito DragÃ³n
+NamePlural = Teralitos DragÃ³n
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_DRAGON
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [DARKTERASHARD]
-Name = Dark Tera Shard
-NamePlural = Dark Tera Shards
+Name = Teralito Siniestro
+NamePlural = Teralitos Siniestro
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_DARK
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [STEELTERASHARD]
-Name = Steel Tera Shard
-NamePlural = Steel Tera Shards
+Name = Teralito Acero
+NamePlural = Teralitos Acero
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_STEEL
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [FAIRYTERASHARD]
-Name = Fairy Tera Shard
-NamePlural = Fairy Tera Shards
+Name = Teralito Hada
+NamePlural = Teralitos Hada
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_FAIRY
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [STELLARTERASHARD]
-Name = Stellar Tera Shard
-NamePlural = Stellar Tera Shards
+Name = Teralito Estelar
+NamePlural = Teralitos Estelar
 Pocket = 1
 Price = 2000
 FieldUse = OnPokemon
 Flags = Fling_30,TeraShard_STELLAR
-Description = On rare occasions, these shards form when a Tera Pokémon falls in battle and its Tera Jewel shatters.
+Description = En raras ocasiones, estas esquirlas se forman cuando un PokÃ©mon Teracristal cae en combate y su Joya Teracristal se rompe.
 #-------------------------------
 [MYSTERYTERAJEWEL]
-Name = Mystery Tera Jewel
-NamePlural = Mystery Tera Jewels
+Name = Joya Tera Misteriosa
+NamePlural = Joyas Tera Misteriosas
 Pocket = 1
 Price = 10000
 FieldUse = OnPokemon
 Flags = Fling_60,TeraShard_Random
-Description = A mostly in-tact Tera Jewel. Its awkward shape makes it hard to tell what Tera Type it may unlock.
+Description = Una Joya Teracristal casi intacta. Su extraÃ±a forma dificulta saber quÃ© Tipo Tera puede desbloquear.
 #-------------------------------
 [MASTERTERAJEWEL]
-Name = Master Tera Jewel
-NamePlural = Master Tera Jewels
+Name = Joya Tera Maestra
+NamePlural = Joyas Tera Maestras
 Pocket = 1
 Price = 100000
 FieldUse = OnPokemon
 Flags = Fling_60,TeraShard_Choose
-Description = A perfectly hexogonal Tera Jewel. Using this can unlock any Tera Type that the user desires.
+Description = Una Joya Teracristal perfectamente hexagonal. Permite desbloquear cualquier Tipo Tera que el usuario desee.
 #-------------------------------
 [RADIANTTERAJEWEL]
-Name = Radiant Tera Jewel
-NamePlural = Radiant Tera Jewels
+Name = Joya Tera Radiante
+NamePlural = Joyas Tera Radiantes
 Pocket = 7
 Price = 4000
 BattleUse = Direct
 Flags = Fling_50,UsesAllBattleActions
-Description = A jewel glistening with Terastal energy. It can fully recharge your Tera Orb in battle.
+Description = Una joya que brilla con energÃ­a Teracristal. Puede recargar completamente tu Orbe Teracristal en combate.
 #-------------------------------
 [GLIMMERINGCHARM]
-Name = Glimmering Charm
-NamePlural = Glimmering Charms
+Name = Amuleto Brillante
+NamePlural = Amuletos Brillantes
 Pocket = 8
 Price = 0
 Flags = KeyItem
-Description = A mysterious glimmering charm that increases the number of Tera Shards you receive from Tera Raid Battles.
+Description = Un misterioso amuleto brillante que aumenta la cantidad de Teralitos obtenidos en Teraincursiones.

@@ -51,7 +51,7 @@ class Pokemon
     return if !getTeraType(true).nil? || [:QMARKS, :SHADOW].include?(value)
     if value == :Random
       @tera_type = pbGetRandomType
-    elsif GameData::Type.exists?(value) && !GameData::Type.get(value).pseudo_type
+    elsif GameData::Type.exists?(value) && (!GameData::Type.get(value).pseudo_type || value == :STELLAR)
       @tera_type = value
     elsif !species_data.types.include?(@tera_type)
       @tera_type = species_data.types.sample
@@ -65,7 +65,7 @@ class Pokemon
       next if !flag.include?("TeraType_")
       check_type = $~[1].to_sym if flag[/^TeraType_(\w+)/i]
       type_data = GameData::Type.try_get(check_type)
-      if type_data && !type_data.pseudo_type
+      if type_data && (!type_data.pseudo_type || check_type == :STELLAR)
         next if [:QMARKS, :SHADOW].include?(check_type)
         type = check_type
       elsif check_type == :Random && !@tera_type 

@@ -1,4 +1,4 @@
-﻿# See the documentation on the wiki to learn how to edit this file.
+# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [VENUSAUR,2]
 BackSprite = 0,0
@@ -127,11 +127,11 @@ DmaxFrontSprite = -7,8
 DmaxShadowX = 0
 #-------------------------------
 [RILLABOOM,1]
-BackSprite = 0,0
+BackSprite = 0,20
 FrontSprite = -1,5
 ShadowX = -1
 ShadowSize = 4
-DmaxBackSprite = 0,0
+DmaxBackSprite = 0,30
 DmaxFrontSprite = -1,5
 DmaxShadowX = 0
 #-------------------------------

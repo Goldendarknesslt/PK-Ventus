@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [TERABLAST]
-Name = Tera Blast
+Name = TeraexplosiÃ³n
 Type = NORMAL
 Category = Special
 Power = 80
@@ -10,4 +10,4 @@ TotalPP = 10
 Target = NearOther
 FunctionCode = CategoryDependsOnHigherDamageTera
 Flags = CanProtect,CanMirrorMove
-Description = Move type changes to match a Terastallized user's Tera Type. Deals damage based on user's higher stat.
+Description = El tipo del movimiento cambia para coincidir con el Tipo Tera del usuario. Inflige daÃ±o segÃºn la estadÃ­stica de ataque mÃ¡s alta.

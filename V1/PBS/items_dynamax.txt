@@ -1,47 +1,47 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [DYNAMAXBAND]
-Name = Dynamax Band
-NamePlural = Dynamax Bands
+Name = Pulsera Dinamax
+NamePlural = Pulseras Dinamax
 Pocket = 8
 Price = 0
 Flags = KeyItem,DynamaxBand
-Description = A Wishing Star has been affixed to it. It lets out light that allows Pokémon to Dynamax when at a Power Spot.
+Description = Tiene incrustada una Estrella Deseo. Emite una luz que permite a los PokÃ©mon dinamaximizarse en Zonas de Poder.
 #-------------------------------
 [WISHINGSTAR]
-Name = Wishing Star
-NamePlural = Wishing Stars
+Name = Estrella Deseo
+NamePlural = Estrellas Deseo
 Pocket = 7
 Price = 4000
 BattleUse = Direct
 Flags = Fling_50,UsesAllBattleActions
-Description = A stone that radiates Dynamax energy. It can fully recharge your Dynamax Band in battle.
+Description = Una piedra que irradia energÃ­a Dinamax. Puede recargar completamente tu Pulsera Dinamax en combate.
 #-------------------------------
 [DYNAMAXCANDY]
-Name = Dynamax Candy
-NamePlural = Dynamax Candies
+Name = Caramelo Dinamax
+NamePlural = Caramelos Dinamax
 Pocket = 2
 Price = 0
 FieldUse = OnPokemon
 Flags = Fling_30
-Description = Raises the Dynamax Level of a single Pokémon by one. A higher level means higher HP when Dynamaxed.
+Description = Aumenta el nivel Dinamax de un PokÃ©mon en uno. Un nivel mayor se traduce en mÃ¡s PS al hacer Dinamax.
 #-------------------------------
 [DYNAMAXCANDYXL]
-Name = Dynamax Candy XL
-NamePlural = Dynamax Candies XL
+Name = Caramelo Dinamax XL
+NamePlural = Caramelos Dinamax XL
 Pocket = 2
 Price = 0
 FieldUse = OnPokemon
 Flags = Fling_30
-Description = Maxes out the Dynamax Level of a single Pokémon. A higher level means higher HP when Dynamaxed.
+Description = Lleva al mÃ¡ximo el nivel Dinamax de un PokÃ©mon. Un nivel mayor se traduce en mÃ¡s PS al hacer Dinamax.
 #-------------------------------
 [MAXSOUP]
-Name = Max Soup
-NamePlural = Max Soups
+Name = Sopa Max
+NamePlural = Sopas Max
 PortionName = serving of Max Soup
 PortionNamePlural = servings of Max Soup
 Pocket = 2
 Price = 10000
 FieldUse = OnPokemon
 Flags = Fling_30
-Description = A soup that packs a huge kick. Certain Pokémon that consume it may be given the ability to Gigantamax.
+Description = Una sopa especial que tiene un gran efecto. Permite a ciertos PokÃ©mon adquirir el factor Gigamax.

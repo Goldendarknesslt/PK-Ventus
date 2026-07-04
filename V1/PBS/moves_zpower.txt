@@ -1,7 +1,7 @@
 ﻿# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [BREAKNECKBLITZ]
-Name = Breakneck Blitz
+Name = Carrera Arrolladora
 Type = NORMAL
 Category = Physical
 Power = 1
@@ -9,10 +9,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_NORMAL,CannotMetronome
-Description = The user builds up its momentum using its Z-Power and crashes into the target at full speed.
+Description = El usuario embiste al objetivo con todas sus fuerzas utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [ALLOUTPUMMELING]
-Name = All-Out Pummeling
+Name = RÃ¡faga Demoledora
 Type = FIGHTING
 Category = Physical
 Power = 1
@@ -20,10 +20,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_FIGHTING,CannotMetronome
-Description = The user rams an energy orb created by its Z-Power into the target with full force.
+Description = El usuario golpea al objetivo repetidamente con toda su fuerza utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [SUPERSONICSKYSTRIKE]
-Name = Supersonic Skystrike
+Name = Picado SupersÃ³nico
 Type = FLYING
 Category = Physical
 Power = 1
@@ -31,10 +31,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_FLYING,CannotMetronome
-Description = The user soars up with its Z-Power and plummets toward the target at full speed.
+Description = El usuario se eleva al cielo y desciende a gran velocidad sobre el objetivo utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [ACIDDOWNPOUR]
-Name = Acid Downpour
+Name = Diluvio Corrosivo
 Type = POISON
 Category = Physical
 Power = 1
@@ -42,10 +42,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_POISON,CannotMetronome
-Description = The user creates a poisonous swamp using its Z-Power and sinks the target into it at full force.
+Description = El usuario ataca al objetivo con un diluvio de Ã¡cido corrosivo utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [TECTONICRAGE]
-Name = Tectonic Rage
+Name = Barrena Furia Tierra
 Type = GROUND
 Category = Physical
 Power = 1
@@ -53,10 +53,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_GROUND,CannotMetronome
-Description = The user burrows deep into the ground and slams into the target with the full force of its Z-Power.
+Description = El usuario abre la tierra y sepulta al objetivo utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [CONTINENTALCRUSH]
-Name = Continental Crush
+Name = Apocalipsis LÃ­tico
 Type = ROCK
 Category = Physical
 Power = 1
@@ -64,10 +64,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_ROCK,CannotMetronome
-Description = The user summons a huge rock mountain using its Z-Power and drops it onto the target with full force.
+Description = El usuario invoca una roca gigantesca y la deja caer sobre el objetivo utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [SAVAGESPINOUT]
-Name = Savage Spin-Out
+Name = Guillotina Sedosa
 Type = BUG
 Category = Physical
 Power = 1
@@ -75,10 +75,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_BUG,CannotMetronome
-Description = The user binds the target with full force with threads of silk that the user spits using its Z-Power.
+Description = El usuario envuelve al objetivo en hilos de seda y lo golpea utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [NEVERENDINGNIGHTMARE]
-Name = Never-Ending Nightmare
+Name = Presa Espectral
 Type = GHOST
 Category = Physical
 Power = 1
@@ -86,10 +86,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_GHOST,CannotMetronome
-Description = Deep-seated grudges summoned by the user's Z-Power trap the target.
+Description = El usuario arrastra al objetivo a un mundo de pesadilla utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [CORKSCREWCRASH]
-Name = Corkscrew Crash
+Name = HÃ©lice Demoledora
 Type = STEEL
 Category = Physical
 Power = 1
@@ -97,10 +97,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_STEEL,CannotMetronome
-Description = The user spins very fast and rams into the target with the full force of its Z-Power.
+Description = El usuario gira a gran velocidad y embiste al objetivo utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [INFERNOOVERDRIVE]
-Name = Inferno Overdrive
+Name = Hecatombe PÃ­rica
 Type = FIRE
 Category = Physical
 Power = 1
@@ -108,10 +108,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_FIRE,CannotMetronome
-Description = The user breathes a stream of intense fire toward the target with the full force of its Z-Power.
+Description = El usuario ataca con una inmensa bola de fuego utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [HYDROVORTEX]
-Name = Hydro Vortex
+Name = Diluvio SubsÃ³nico
 Type = WATER
 Category = Physical
 Power = 1
@@ -119,10 +119,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_WATER,CannotMetronome
-Description = The user creates a huge whirling current using its Z-Power to swallow the target with full force.
+Description = El usuario atrapa al objetivo en un torbellino de agua utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [BLOOMDOOM]
-Name = Bloom Doom
+Name = MegatÃ³n Floral
 Type = GRASS
 Category = Physical
 Power = 1
@@ -130,10 +130,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_GRASS,CannotMetronome
-Description = The user collects energy from plants using its Z-Power and attacks the target with full force.
+Description = El usuario concentra la energÃ­a de la naturaleza para aplastar al objetivo utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [GIGAVOLTHAVOC]
-Name = Gigavolt Havoc
+Name = Gigavoltio CaÃ³tico
 Type = ELECTRIC
 Category = Physical
 Power = 1
@@ -141,10 +141,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_ELECTRIC,CannotMetronome
-Description = The user hits the target with a powerful electric current collected by its Z-Power.
+Description = El usuario libera una gran descarga elÃ©ctrica utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [SHATTEREDPSYCHE]
-Name = Shattered Psyche
+Name = DisrupciÃ³n Mental
 Type = PSYCHIC
 Category = Physical
 Power = 1
@@ -152,10 +152,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_PSYCHIC,CannotMetronome
-Description = The user controls the target with its Z-Power and hurts the target with full force.
+Description = El usuario ataca la mente del objetivo con poder psÃ­quico utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [SUBZEROSLAMMER]
-Name = Subzero Slammer
+Name = Crioaliento Despiadado
 Type = ICE
 Category = Physical
 Power = 1
@@ -163,10 +163,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_ICE,CannotMetronome
-Description = The user dramatically drops the temperature using its Z-Power and freezes the target with full force.
+Description = El usuario congela al objetivo y lo golpea utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [DEVASTATINGDRAKE]
-Name = Devastating Drake
+Name = Dracoaliento Devastador
 Type = DRAGON
 Category = Physical
 Power = 1
@@ -174,10 +174,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_DRAGON,CannotMetronome
-Description = The user materializes its aura using its Z-Power and attacks the target with full force.
+Description = El usuario materializa el aura de un dragÃ³n para golpear utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [BLACKHOLEECLIPSE]
-Name = Black Hole Eclipse
+Name = Agujero Negro Aniquilador
 Type = DARK
 Category = Physical
 Power = 1
@@ -185,10 +185,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_DARK,CannotMetronome
-Description = The user gathers dark energy using its Z-Power and sucks the target into it.
+Description = El usuario crea un agujero negro que absorbe al objetivo utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [TWINKLETACKLE]
-Name = Twinkle Tackle
+Name = Arrullo de la Noche Estrellada
 Type = FAIRY
 Category = Physical
 Power = 1
@@ -196,10 +196,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove_FAIRY,CannotMetronome
-Description = The user creates a very charming space using its Z-Power and totally toys with the target.
+Description = El usuario lleva al objetivo a un mundo de ensueÃ±o y lo golpea utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [CATASTROPIKA]
-Name = Catastropika
+Name = Bikvoltio Devastador
 Type = ELECTRIC
 Category = Physical
 Power = 210
@@ -207,10 +207,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove,Contact,CannotMetronome
-Description = Pikachu surrounds itself with the maximum amount of electricity using its Z-Power.
+Description = Pikachu se rodea de una gran cantidad de electricidad y embiste con fuerza utilizando su Poder Z.
 #-------------------------------
 [TENMILLIONVOLTTHUNDERBOLT]
-Name = 10_000_000 Volt Thunderbolt
+Name = Gigarrayo Fulminante
 Type = ELECTRIC
 Category = Special
 Power = 195
@@ -218,10 +218,10 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove,HighCriticalHitRate_2,CannotMetronome
-Description = Pikachu wearing a cap unleashes a jolt of electricity. Critical hits land more easily.
+Description = Pikachu desata mÃºltiples rayos multicolores de gran potencia utilizando su Poder Z.
 #-------------------------------
 [STOKEDSPARKSURFER]
-Name = Stoked Sparksurfer
+Name = Surfeo de Voltios
 Type = ELECTRIC
 Category = Special
 Power = 175
@@ -231,10 +231,10 @@ Target = NearOther
 FunctionCode = ParalyzeTarget
 Flags = ZMove,CannotMetronome
 EffectChance = 100
-Description = Alolan Raichu attacks the target using its Z-Power and paralyzes the target.
+Description = Raichu de Alola surfea sobre su propia cola cargada de electricidad utilizando su Poder Z.
 #-------------------------------
 [EXTREMEEVOBOOST]
-Name = Extreme Evoboost
+Name = Novena Potencia
 Type = NORMAL
 Category = Status
 Accuracy = 0
@@ -242,10 +242,10 @@ TotalPP = 1
 Target = User
 FunctionCode = RaiseUserMainStats2
 Flags = ZMove,CannotMetronome
-Description = Eevee gets energy from its evolved friends and boosts its stats sharply.
+Description = Eevee convoca a todas sus evoluciones para recibir su energÃ­a y aumentar enormemente sus estadÃ­sticas utilizando su Poder Z.
 #-------------------------------
 [PULVERIZINGPANCAKE]
-Name = Pulverizing Pancake
+Name = Arrojo Intempestivo
 Type = NORMAL
 Category = Physical
 Power = 210
@@ -253,7 +253,7 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove,Contact,CannotMetronome
-Description = Snorlax moves its enormous body energetically and attacks the target with full force.
+Description = Snorlax se despierta y aplasta al oponente con todo su peso utilizando su Poder Z.
 #-------------------------------
 [GENESISSUPERNOVA]
 Name = Genesis Supernova

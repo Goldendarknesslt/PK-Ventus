@@ -108,3 +108,4 @@ module Scripts
 end
 
 Scripts.dump
+exit

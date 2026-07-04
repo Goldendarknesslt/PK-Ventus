@@ -196,28 +196,21 @@ class Battle
   # Animates Terastallization and updates the battler's attributes.
   #-----------------------------------------------------------------------------
   def pbAnimateTerastallization(battler)
-    if @scene.pbCommonAnimationExists?("Terastallize")
-      pbCommonAnimation("Terastallize", battler)
+    if Settings::SHOW_TERA_ANIM && $PokemonSystem.battlescene == 0
+      @scene.pbShowTerastallize(battler.index)
       battler.pokemon.terastallized = true
       battler.form_update
-      pbCommonAnimation("Terastallize2", battler)
-    else 
-      if Settings::SHOW_TERA_ANIM && $PokemonSystem.battlescene == 0
-        @scene.pbShowTerastallize(battler.index)
-        battler.pokemon.terastallized = true
-        battler.form_update
+    else
+      if battler.wild?
+        pbDisplay(_INTL("{1} surrounded itself in Terastal energy!", battler.pbThis))
       else
-        if battler.wild?
-          pbDisplay(_INTL("{1} surrounded itself in Terastal energy!", battler.pbThis))
-        else
-          trainerName = pbGetOwnerName(battler.index)
-          pbDisplay(_INTL("{1} is reacting to {2}'s {3}!", battler.pbThis, trainerName, pbGetTeraOrbName(battler.index)))
-        end
-        @scene.pbRevertBattlerStart(battler.index)
-        battler.pokemon.terastallized = true
-        battler.form_update
-        @scene.pbRevertTera(battler.index)
+        trainerName = pbGetOwnerName(battler.index)
+        pbDisplay(_INTL("{1} is reacting to {2}'s {3}!", battler.pbThis, trainerName, pbGetTeraOrbName(battler.index)))
       end
+      @scene.pbRevertBattlerStart(battler.index)
+      battler.pokemon.terastallized = true
+      battler.form_update
+      @scene.pbRevertTera(battler.index)
     end
     battler.ability_id = battler.pokemon.ability_id
   end
