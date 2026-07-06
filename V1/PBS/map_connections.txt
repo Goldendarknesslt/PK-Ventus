@@ -28,5 +28,5 @@
 41,South,6,45,North,0
 # Ruta 7 (47) - Frente de Batalla (52)
 47,East,8,52,West,0
-# Pueblo Inicio (2) - mapa inicio (48)
-2,0,30,48,44,0
+# Ruta01 (78) - mapa inicio (48)
+78,North,0,48,South,0

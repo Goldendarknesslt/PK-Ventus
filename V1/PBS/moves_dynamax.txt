@@ -1,7 +1,7 @@
-﻿# See the documentation on the wiki to learn how to edit this file.
+# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [MAXGUARD]
-Name = Barrera MÃ¡xima
+Name = Barrera Maxima
 Type = NORMAL
 Category = Status
 Accuracy = 0
@@ -13,7 +13,7 @@ Flags = DynamaxMove,CannotMetronome
 Description = El usuario se protege de todos los ataques, incluidos los Movimientos Dinamax. Puede fallar si se usa consecutivamente.
 #-------------------------------
 [MAXKNUCKLE]
-Name = MaxipuÃ±o
+Name = Maxipuno
 Type = FIGHTING
 Category = Physical
 Power = 1
@@ -37,7 +37,7 @@ Flags = DynamaxMove_STEEL,CannotMetronome
 Description = Ataque de tipo Acero que usan los PokÃ©mon Dinamax. Aumenta la Defensa de los PokÃ©mon aliados.
 #-------------------------------
 [MAXOOZE]
-Name = MaxiÃ¡cido
+Name = Maxiacido
 Type = POISON
 Category = Physical
 Power = 1
@@ -61,7 +61,7 @@ Flags = DynamaxMove_GROUND,CannotMetronome
 Description = Ataque de tipo Tierra que usan los PokÃ©mon Dinamax. Aumenta la Defensa Especial de los PokÃ©mon aliados.
 #-------------------------------
 [MAXAIRSTREAM]
-Name = MaxiciclÃ³n
+Name = Maxiciclon
 Type = FLYING
 Category = Physical
 Power = 1
@@ -133,7 +133,7 @@ Flags = DynamaxMove_NORMAL,CannotMetronome
 Description = Ataque de tipo Normal que usan los PokÃ©mon Dinamax. Reduce la Velocidad de los PokÃ©mon rivales.
 #-------------------------------
 [MAXFLARE]
-Name = MaxigniciÃ³n
+Name = Maxignicion
 Type = FIRE
 Category = Physical
 Power = 1
@@ -253,7 +253,7 @@ Flags = GmaxMove,CannotMetronome
 Description = Ataque de tipo Fuego que usa Charizard Gigamax. DaÃ±a a los rivales que no sean de tipo Fuego durante 4 turnos.
 #-------------------------------
 [GMAXCANNONADE]
-Name = GigacaÃ±Ã³n
+Name = Gigacanon
 Type = WATER
 Category = Physical
 Power = 1
@@ -265,7 +265,7 @@ Flags = GmaxMove,CannotMetronome
 Description = Ataque de tipo Agua que usa Blastoise Gigamax. DaÃ±a a los rivales que no sean de tipo Agua durante 4 turnos.
 #-------------------------------
 [GMAXVOLCALITH]
-Name = Gigarroca Ãgnea
+Name = Gigarroca Ignea
 Type = ROCK
 Category = Physical
 Power = 1
@@ -286,7 +286,7 @@ TotalPP = 1
 Target = NearFoe
 FunctionCode = IgnoreTargetAbility
 Flags = GmaxMove,CannotMetronome
-Description = A G-Max Move used by G-Max Rillaboom. Ignores opponent's Abilities that would reduce damage.
+Description = Ataque de tipo Planta que usa Rillaboom Gigamax. Ignora las habilidades del rival que reduzcan el dano.
 #-------------------------------
 [GMAXFIREBALL]
 Name = G-Max Fireball
@@ -298,7 +298,7 @@ TotalPP = 1
 Target = NearFoe
 FunctionCode = IgnoreTargetAbility
 Flags = GmaxMove,CannotMetronome
-Description = A G-Max Move used by G-Max Cinderace. Ignores opponent's Abilities that would reduce damage.
+Description = Ataque de tipo Fuego que usa Cinderace Gigamax. Ignora las habilidades del rival que reduzcan el dano.
 #-------------------------------
 [GMAXHYDROSNIPE]
 Name = G-Max Hydrosnipe
@@ -310,7 +310,7 @@ TotalPP = 1
 Target = NearFoe
 FunctionCode = IgnoreTargetAbility
 Flags = GmaxMove,CannotMetronome
-Description = A G-Max Move used by G-Max Inteleon. Ignores opponent's Abilities that would reduce damage.
+Description = Ataque de tipo Agua que usa Inteleon Gigamax. Ignora las habilidades del rival que reduzcan el dano.
 #-------------------------------
 [GMAXVOLTCRASH]
 Name = G-Max Volt Crash
@@ -322,7 +322,7 @@ TotalPP = 1
 Target = NearFoe
 FunctionCode = ParalyzeTargetSide
 Flags = GmaxMove,CannotMetronome
-Description = A G-Max Move used by G-Max Pikachu. May paralyze all opposing Pokémon.
+Description = Ataque de tipo Electrico que usa Pikachu Gigamax. Puede paralizar a todos los Pokemon oponentes.
 #-------------------------------
 [GMAXMALODOR]
 Name = Gigapestilencia
@@ -358,7 +358,7 @@ TotalPP = 1
 Target = NearFoe
 FunctionCode = PoisonParalyzeOrSleepTargetSide
 Flags = GmaxMove,CannotMetronome
-Description = A G-Max Move used by G-Max Butterfree. Opposing Pokémon may fall asleep, or become poisoned or paralyzed.
+Description = Ataque de tipo Bicho que usa Butterfree Gigamax. Puede dormir, envenenar o paralizar a los oponentes.
 #-------------------------------
 [GMAXSMITE]
 Name = G-Max Smite
@@ -370,7 +370,7 @@ TotalPP = 1
 Target = NearFoe
 FunctionCode = ConfuseTargetSide
 Flags = GmaxMove,CannotMetronome
-Description = A G-Max Move used by G-Max Hatterene. May confuse all opposing Pokémon.
+Description = Ataque de tipo Psiquico que usa Hatterene Gigamax. Puede confundir a todos los Pokemon oponentes.
 #-------------------------------
 [GMAXCUDDLE]
 Name = G-Max Cuddle
@@ -382,7 +382,7 @@ TotalPP = 1
 Target = NearFoe
 FunctionCode = InfatuateTargetSide
 Flags = GmaxMove,CannotMetronome
-Description = A G-Max Move used by G-Max Eevee. May infatuate all opposing Pokémon.
+Description = Ataque de tipo Normal que usa Eevee Gigamax. Puede enamorar a todos los Pokemon oponentes del genero opuesto.
 #-------------------------------
 [GMAXGOLDRUSH]
 Name = G-Max Gold Rush
@@ -394,7 +394,7 @@ TotalPP = 1
 Target = NearFoe
 FunctionCode = ConfuseTargetSideAddMoney
 Flags = GmaxMove,CannotMetronome
-Description = A G-Max Move used by G-Max Meowth. May confuse all opposing Pokémon. Also earns extra money.
+Description = Ataque de tipo Normal que usa Meowth Gigamax. Puede confundir a los oponentes y hace ganar dinero extra.
 #-------------------------------
 [GMAXSTONESURGE]
 Name = Gigatrampa Roca
@@ -421,7 +421,7 @@ Flags = GmaxMove,CannotMetronome
 Description = Ataque de tipo Acero que usa Copperajah Gigamax. Llena el campo rival de pÃºas de acero que daÃ±an al entrar.
 #-------------------------------
 [GMAXCENTIFERNO]
-Name = GigaciempiÃ©s
+Name = Gigaciempies
 Type = FIRE
 Category = Physical
 Power = 1
@@ -466,10 +466,10 @@ TotalPP = 1
 Target = NearFoe
 FunctionCode = RemoveSideEffectsAndTerrain
 Flags = GmaxMove,CannotMetronome
-Description = A G-Max Move used by G-Max Corviknight. Removes effects like Reflect and Light Screen from the field.
+Description = Ataque de tipo Volador que usa Corviknight Gigamax. Elimina los efectos como Reflejo y Pantalla de Luz del campo.
 #-------------------------------
 [GMAXGRAVITAS]
-Name = GigabÃ³veda
+Name = Gigaboveda
 Type = PSYCHIC
 Category = Physical
 Power = 1
@@ -493,7 +493,7 @@ Flags = GmaxMove,CannotMetronome
 Description = Ataque de tipo Hada que usa Alcremie Gigamax. Cura un 1/6 de los PS mÃ¡ximos de los PokÃ©mon aliados.
 #-------------------------------
 [GMAXSWEETNESS]
-Name = GigaazÃºcar
+Name = Gigaazucar
 Type = GRASS
 Category = Physical
 Power = 1
@@ -505,7 +505,7 @@ Flags = GmaxMove,CannotMetronome
 Description = Ataque de tipo Planta que usa Appletun Gigamax. Cura los problemas de estado de los aliados.
 #-------------------------------
 [GMAXTARTNESS]
-Name = GigadevaluaciÃ³n
+Name = Gigadevaluacion
 Type = GRASS
 Category = Physical
 Power = 1
@@ -562,7 +562,7 @@ TotalPP = 1
 Target = NearFoe
 FunctionCode = UserSideCriticalBoost1
 Flags = GmaxMove,CannotMetronome
-Description = A G-Max Move used by G-Max Machamp. Boosts the chance of critical hits for all ally Pokémon.
+Description = Ataque de tipo Lucha que usa Machamp Gigamax. Aumenta la probabilidad de asestar golpes criticos del bando aliado.
 #-------------------------------
 [GMAXTERROR]
 Name = Gigaterror
@@ -598,7 +598,7 @@ TotalPP = 1
 Target = NearFoe
 FunctionCode = DisableTargetSideUsingSameMoveConsecutively
 Flags = GmaxMove,CannotMetronome
-Description = A G-Max Move used by G-Max Melmetal. Prevents opponents from using the same move twice in a row.
+Description = Ataque de tipo Acero que usa Melmetal Gigamax. Impide que los oponentes usen el mismo movimiento de forma consecutiva.
 #-------------------------------
 [GMAXONEBLOW]
 Name = Gigagolpe Feroz (Brusco)

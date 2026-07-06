@@ -191,7 +191,7 @@ class Battle::Scene
       mode = (shadowTrainer) ? 2 : (firstAction) ? 0 : 1
     end
     cmds = [
-      _INTL("What will\n{1} do?", @battle.battlers[idxBattler].name),
+      _INTL("Que hara\n{1}?", @battle.battlers[idxBattler].name),
       _INTL("Fight"), bagCommand,
       _INTL("Pokémon"), runCommand
     ]
@@ -223,9 +223,6 @@ class Battle::Scene
     mechanics.push(:dynamax) if @battle.respond_to?(:pbCanDynamax?) && @battle.pbCanDynamax?(idxBattler)
     mechanics.push(:tera) if @battle.respond_to?(:pbCanTerastallize?) && @battle.pbCanTerastallize?(idxBattler)
     mechanics.push(:ultra) if @battle.respond_to?(:pbCanUltraBurst?) && @battle.pbCanUltraBurst?(idxBattler)
-    
-    # Imprimir en la consola negra para depurar las mecánicas detectadas
-    echoln "--- MECH ELIGIBLE FOR #{battler.name}: #{mechanics.inspect} ---"
     
     if !mechanics.empty?
       active_idx = mechanics.index(specialAction) || 0

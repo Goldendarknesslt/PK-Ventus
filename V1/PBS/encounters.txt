@@ -1,4 +1,4 @@
-﻿# See the documentation on the wiki to learn how to edit this file.
+﻿# Consulta la documentación en la wiki para aprender cómo editar este archivo.
 #-------------------------------
 [002] # Pueblo Inicio
 Water,2
@@ -115,8 +115,8 @@ BugContest,21
     5,PINSIR,13,14
     5,SCYTHER,13,14
 PokeRadar,40
-    50,BUTTERFREE,15,18
     50,BEEDRILL,15,18
+    50,BUTTERFREE,15,18
 #-------------------------------
 [031] # Ruta 3
 Land,21
@@ -309,3 +309,12 @@ Land,21
     10,PIKACHU,11,14
     10,SANDSHREW_1,11,14
     10,VULPIX_1,11,14
+#-------------------------------
+[078] # Ruta01
+Land,21
+    20,CATERPIE,5,7
+    20,VULPIX,5,6
+    20,PIDGEY,5,7
+    20,RATTATA,5,6
+    10,PIKACHU,5,6
+    1,CHARMANDER,6,7

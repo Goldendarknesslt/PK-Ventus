@@ -1,4 +1,4 @@
-﻿# See the documentation on the wiki to learn how to edit this file.
+# See the documentation on the wiki to learn how to edit this file.
 #-------------------------------
 [BREAKNECKBLITZ]
 Name = Carrera Arrolladora
@@ -12,7 +12,7 @@ Flags = ZMove_NORMAL,CannotMetronome
 Description = El usuario embiste al objetivo con todas sus fuerzas utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [ALLOUTPUMMELING]
-Name = RÃ¡faga Demoledora
+Name = Rafaga Demoledora
 Type = FIGHTING
 Category = Physical
 Power = 1
@@ -23,7 +23,7 @@ Flags = ZMove_FIGHTING,CannotMetronome
 Description = El usuario golpea al objetivo repetidamente con toda su fuerza utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [SUPERSONICSKYSTRIKE]
-Name = Picado SupersÃ³nico
+Name = Picado Supersonico
 Type = FLYING
 Category = Physical
 Power = 1
@@ -56,7 +56,7 @@ Flags = ZMove_GROUND,CannotMetronome
 Description = El usuario abre la tierra y sepulta al objetivo utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [CONTINENTALCRUSH]
-Name = Apocalipsis LÃ­tico
+Name = Apocalipsis Litico
 Type = ROCK
 Category = Physical
 Power = 1
@@ -89,7 +89,7 @@ Flags = ZMove_GHOST,CannotMetronome
 Description = El usuario arrastra al objetivo a un mundo de pesadilla utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [CORKSCREWCRASH]
-Name = HÃ©lice Demoledora
+Name = Helice Demoledora
 Type = STEEL
 Category = Physical
 Power = 1
@@ -100,7 +100,7 @@ Flags = ZMove_STEEL,CannotMetronome
 Description = El usuario gira a gran velocidad y embiste al objetivo utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [INFERNOOVERDRIVE]
-Name = Hecatombe PÃ­rica
+Name = Hecatombe Pirica
 Type = FIRE
 Category = Physical
 Power = 1
@@ -111,7 +111,7 @@ Flags = ZMove_FIRE,CannotMetronome
 Description = El usuario ataca con una inmensa bola de fuego utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [HYDROVORTEX]
-Name = Diluvio SubsÃ³nico
+Name = Diluvio Subsonico
 Type = WATER
 Category = Physical
 Power = 1
@@ -122,7 +122,7 @@ Flags = ZMove_WATER,CannotMetronome
 Description = El usuario atrapa al objetivo en un torbellino de agua utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [BLOOMDOOM]
-Name = MegatÃ³n Floral
+Name = Megaton Floral
 Type = GRASS
 Category = Physical
 Power = 1
@@ -133,7 +133,7 @@ Flags = ZMove_GRASS,CannotMetronome
 Description = El usuario concentra la energÃ­a de la naturaleza para aplastar al objetivo utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [GIGAVOLTHAVOC]
-Name = Gigavoltio CaÃ³tico
+Name = Gigavoltio Caotico
 Type = ELECTRIC
 Category = Physical
 Power = 1
@@ -144,7 +144,7 @@ Flags = ZMove_ELECTRIC,CannotMetronome
 Description = El usuario libera una gran descarga elÃ©ctrica utilizando su Poder Z. La potencia varÃ­a segÃºn el movimiento base.
 #-------------------------------
 [SHATTEREDPSYCHE]
-Name = DisrupciÃ³n Mental
+Name = Disrupcion Mental
 Type = PSYCHIC
 Category = Physical
 Power = 1
@@ -266,7 +266,7 @@ Target = NearOther
 FunctionCode = DamageTargetStartPsychicTerrain
 Flags = ZMove,CannotMetronome
 EffectChance = 100
-Description = Mew attacks the target with full force. The terrain will be charged with psychic energy.
+Description = Mew ataca al objetivo con todas sus fuerzas. El terreno se cargara de energia psiquica.
 #-------------------------------
 [SINISTERARROWRAID]
 Name = Sinister Arrow Raid
@@ -277,7 +277,7 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove,CannotMetronome
-Description = Decidueye shoots the target with countless arrows using its Z-Power.
+Description = Decidueye ataca al objetivo disparando innumerables flechas con su Poder Z.
 #-------------------------------
 [MALICIOUSMOONSAULT]
 Name = Malicious Moonsault
@@ -288,7 +288,7 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove,Contact,TramplesMinimize,CannotMetronome
-Description = Incineroar crashes into the target using its Z-Power.
+Description = Incineroar embiste con gran fuerza al objetivo utilizando su Poder Z.
 #-------------------------------
 [OCEANICOPERETTA]
 Name = Oceanic Operetta
@@ -299,7 +299,7 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove,CannotMetronome
-Description = Primarina summons a massive amount of water using its Z-Power.
+Description = Primarina invoca una cantidad masiva de agua utilizando su Poder Z.
 #-------------------------------
 [SPLINTEREDSTORMSHARDS]
 Name = Splintered Stormshards
@@ -312,7 +312,7 @@ Target = NearOther
 FunctionCode = DamageTargetRemoveTerrain
 Flags = ZMove,CannotMetronome
 EffectChance = 100
-Description = Lycanroc attacks the target with full force. This move negates the effect on the battlefield.
+Description = Lycanroc ataca al objetivo con todas sus fuerzas. Este movimiento anula el efecto en el campo.
 #-------------------------------
 [LETSSNUGGLEFOREVER]
 Name = Let's Snuggle Forever
@@ -323,7 +323,7 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove,Contact,CannotMetronome
-Description = After obtaining Z-Power, the user, Mimikyu, punches the target with full force.
+Description = Tras obtener el Poder Z, Mimikyu golpea al objetivo con todas sus fuerzas.
 #-------------------------------
 [CLANGOROUSSOULBLAZE]
 Name = Clangorous Soulblaze
@@ -336,7 +336,7 @@ Target = AllNearFoes
 FunctionCode = RaiseUserMainStats1
 Flags = ZMove,Sound,CannotMetronome
 EffectChance = 100
-Description = Kommo-o attacks the opposing Pokémon with full force. This move boosts the user's stats.
+Description = Kommo-o ataca al oponente con todas sus fuerzas. Este movimiento aumenta las estadisticas del usuario.
 #-------------------------------
 [GUARDIANOFALOLA]
 Name = Guardian of Alola
@@ -348,7 +348,7 @@ TotalPP = 1
 Target = NearOther
 FunctionCode = FixedDamageThreeQuartersTargetHP
 Flags = ZMove,CannotMetronome
-Description = The Pokémon obtains Alola's energy using its Z-Power. This reduces the target's HP greatly.
+Description = El Pokemon obtiene la energia de Alola usando su Poder Z. Reduce enormemente los PS del objetivo.
 #-------------------------------
 [SEARINGSUNRAZESMASH]
 Name = Searing Sunraze Smash
@@ -360,7 +360,7 @@ TotalPP = 1
 Target = NearOther
 FunctionCode = IgnoreTargetAbility
 Flags = ZMove,Contact,CannotMetronome
-Description = Solgaleo attacks the target with full force and ignores the target's Ability.
+Description = Solgaleo ataca al objetivo con todas sus fuerzas ignorando su habilidad.
 #-------------------------------
 [MENACINGMOONRAZEMAELSTROM]
 Name = Menacing Moonraze Maelstrom
@@ -372,7 +372,7 @@ TotalPP = 1
 Target = NearOther
 FunctionCode = IgnoreTargetAbility
 Flags = ZMove,CannotMetronome
-Description = Lunala attacks the target with full force and ignores the target's Ability.
+Description = Lunala ataca al objetivo con todas sus fuerzas ignorando su habilidad.
 #-------------------------------
 [LIGHTTHATBURNSTHESKY]
 Name = Light That Burns the Sky
@@ -384,7 +384,7 @@ TotalPP = 1
 Target = NearOther
 FunctionCode = CategoryDependsOnHigherDamageIgnoreTargetAbility
 Flags = ZMove,CannotMetronome
-Description = Deals damage based on the user's higher offensive stat. Ignores the target's Ability.
+Description = Causa dano segun la estadistica de ataque mas alta del usuario. Ignora la habilidad del oponente.
 #-------------------------------
 [SOULSTEALING7STARSTRIKE]
 Name = Soul-Stealing 7-Star Strike
@@ -395,4 +395,4 @@ Accuracy = 0
 TotalPP = 1
 Target = NearOther
 Flags = ZMove,Contact,CannotMetronome
-Description = Marshadow punches and kicks the target consecutively with full force.
+Description = Marshadow golpea y patea al oponente consecutivamente con todas sus fuerzas.

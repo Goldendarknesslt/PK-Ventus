@@ -207,12 +207,28 @@ module Input
       _localization_update
       if !defined?($_running_shoes_aliased) && defined?(Game_Player) && Game_Player.method_defined?(:pbCanRun?)
         $_running_shoes_aliased = true
-        # Renombrar Interruptor 70 a "multimecanicas" en la base de datos de RPG Maker XP
+
+
+        # Renombrar Interruptor 70 a "orbe_siempre_cargado" y 80 a "multimecanicas" en la base de datos
         system_data = load_data("Data/System.rxdata") rescue nil
         if system_data && system_data.respond_to?(:switches)
-          if system_data.switches[70] != "multimecanicas"
-            system_data.switches[70] = "multimecanicas"
-            save_data(system_data, "Data/System.rxdata")
+          changed = false
+          if system_data.switches[70] != "orbe_siempre_cargado"
+            system_data.switches[70] = "orbe_siempre_cargado"
+            changed = true
+          end
+          if system_data.switches[80] != "multimecanicas"
+            system_data.switches[80] = "multimecanicas"
+            changed = true
+          end
+          save_data(system_data, "Data/System.rxdata") if changed
+          
+          # Volcar la lista de todos los interruptores con nombre a un archivo de texto
+          File.open("switches_list.txt", "w") do |f|
+            system_data.switches.each_with_index do |name, idx|
+              next if idx == 0 || name.nil? || name.empty?
+              f.write("Interruptor #{idx}: #{name}\n")
+            end
           end
         end
         # Registrar en los metadatos de versiones antiguas de Essentials (v19 y anteriores)
@@ -283,12 +299,12 @@ class Battle
   end
   
   def pbCanUseMultipleGimmicks?
-    # 1. Activado temporalmente mediante el Interruptor 70
-    return true if $game_switches && $game_switches[70]
+    # 1. Activado temporalmente mediante el Interruptor 80
+    return true if $game_switches && $game_switches[80]
     # 2. Activado porque el mapa actual tiene "MultipleGimmicks = true" en map_metadata.txt
     if $game_map
       # Intentar leer mediante el sistema antiguo pbGetMetadata (v19 y anteriores)
-      if defined?(MetadataMultipleGimmicks)
+      if defined?(MetadataMultipleGimmicks) && respond_to?(:pbGetMetadata)
         val = pbGetMetadata($game_map.map_id, MetadataMultipleGimmicks) rescue nil
         return true if val == true
       end
@@ -431,3 +447,5 @@ def pbTurnToward(charA, charB)
     sy > 0 ? charA.turn_up : charA.turn_down
   end
 end
+
+

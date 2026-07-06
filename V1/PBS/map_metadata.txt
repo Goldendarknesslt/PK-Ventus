@@ -407,3 +407,7 @@ Name = Región Tiall
 Outdoor = true
 MapPosition = 1,13,16
 BattleBack = city
+#-------------------------------
+[078]   # Ruta01
+Outdoor = true
+LocationSign = 
